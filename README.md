@@ -10,7 +10,7 @@ from customer-facing templates to backend features and full apps built from scra
 
 - **Versapay**: customer-facing templates in LiquidJS, backend tickets in Ruby and
   JavaScript, and an end-to-end flow on a new project built from scratch
-- **Daytona Glass**: a quoting and invoicing platform for a local auto glass shop, with
+- **Daytona Glass**: a platform for a local auto glass shop, with
   VIN-based pricing, QuickBooks Online and Zoho Calendar integration, and inventory tracking
   (Node.js, SQL, Netlify, Turso)
 
